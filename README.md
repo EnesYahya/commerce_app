@@ -14,6 +14,15 @@ A Flutter mobile app that simulates an e‑commerce experience: browse tech prod
 
 ---
 
+## App Screens
+
+| Home | Product details | Cart |
+|------|-----------------|-----|
+| Product grid with dark glass cards and neon accents | Full-width image, description, and Add to Cart | Cart list with quantity controls and total |
+| ![Home](assets/images/Home.jpeg) | ![Details](assets/images/Details.jpeg) | ![Cart](assets/images/Cart.jpeg) |
+
+---
+
 ## Tech Stack
 
 | Area | Choice |
